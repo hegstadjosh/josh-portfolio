@@ -17,8 +17,8 @@ export const featuredProjects = [
   {
     name: "AlignEd",
     description:
-      "Interactive quantitative study studio and MCP knowledge workspace. Turns dense readings and textbook PDFs into cited study guides, 60fps interactive models, Lead-and-Reveal worked problems, and multi-type FSRS-5 spaced retrieval that external AI agents can query and update.",
-    technologies: ["Next.js", "TypeScript", "PostgreSQL", "pgvector", "FSRS-5", "MCP"],
+      "AI study platform and MCP-connected knowledge workspace for any subject. Drop in course PDFs, lecture notes, or articles to generate cited study guides, interactive concept maps, two-host audio seminars, Teach-It-Back coaching, spaced repetition decks, and multi-document cited chat that Claude or ChatGPT can query directly.",
+    technologies: ["Next.js", "TypeScript", "PostgreSQL", "pgvector", "Gemini", "MCP"],
     previewImage: "/aligned-preview.png",
     previewStyle: "instrument",
     link: "https://alnd.ai",
