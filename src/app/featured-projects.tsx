@@ -11,16 +11,26 @@ function ProjectPreview({
 
   const isDocument =
     "previewStyle" in project && project.previewStyle === "document";
+  const isInstrument =
+    "previewStyle" in project && project.previewStyle === "instrument";
 
   return (
-    <div className={`relative h-full w-full ${isDocument ? "bg-white" : ""}`}>
+    <div
+      className={`relative h-full w-full ${
+        isDocument ? "bg-white" : isInstrument ? "bg-[#0B0E14]" : ""
+      }`}
+    >
       <Image
         src={project.previewImage}
         alt={`${project.name} preview`}
         fill
         sizes="(max-width: 1024px) 100vw, 1024px"
         className={
-          isDocument ? "object-cover object-top" : "object-contain p-12"
+          isDocument
+            ? "object-cover object-top"
+            : isInstrument
+              ? "object-contain p-4 sm:p-6"
+              : "object-contain p-12"
         }
       />
     </div>

@@ -17,8 +17,10 @@ export const featuredProjects = [
   {
     name: "AlignEd",
     description:
-      "Two-sided AI education platform where teachers manage classrooms and assignments, and learners turn course materials into shareable study artifacts. Sole engineer, built as a Research Assistant at Columbia.",
-    technologies: ["Next.js", "TypeScript", "AI"],
+      "Interactive quantitative study studio and MCP knowledge workspace. Turns dense readings and textbook PDFs into cited study guides, 60fps interactive models, Lead-and-Reveal worked problems, and multi-type FSRS-5 spaced retrieval that external AI agents can query and update.",
+    technologies: ["Next.js", "TypeScript", "PostgreSQL", "pgvector", "FSRS-5", "MCP"],
+    previewImage: "/aligned-preview.png",
+    previewStyle: "instrument",
     link: "https://alnd.ai",
   },
   {
